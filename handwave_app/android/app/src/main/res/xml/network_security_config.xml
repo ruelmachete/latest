@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- IMPORTANT: Replace with your actual local IP address -->
+        <domain includeSubdomains="true">192.168.254.188</domain>
+        <!-- You can add more local IPs or a range if needed -->
+        <!-- <domain includeSubdomains="true">10.0.2.2</domain> for Android Emulator localhost -->
+        <!-- <domain includeSubdomains="true">localhost</domain> if running on device and targeting actual localhost -->
+    </domain-config>
+</network-security-config>
